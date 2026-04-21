@@ -6,6 +6,8 @@ O **Xodó Studio** é uma IDE moderna, leve e poderosa, construída sobre **Taur
 
 ![Xodó Studio Logo](./public/logo.png)
 
+![Xodó Studio Screenshot](./public/screenshot.png)
+
 ## Características Principais
 
 -   **Visual Premium:** Tema *Crystal Dark* com detalhes em *Lilás Cristal*.
