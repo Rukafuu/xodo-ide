@@ -1,0 +1,11 @@
+node_modules/
+dist/
+dist-tauri/
+src-tauri/target/
+src-tauri/gen/
+.DS_Store
+*.log
+.env
+.idea/
+.vscode/
+public/logo_zoomed.png
